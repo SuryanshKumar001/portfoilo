@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="https://kit.fontawesome.com/256f79ca68.js" crossorigin="anonymous"></script>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        background-color: black;
+    }
+
+    /* first page */
+    .container{
+        display: flex;
+    } 
+
+
+
+
+    /* left side */
+    .left{
+        padding: 30px 150px;
+        width: 50%;
+        background-color: #D7D7D7;
+        clip-path: polygon(
+        0% 100%,   /* top-left */
+        90% 100%,  /* top-right (slightly inset) */
+        100% 0%, /* bottom-right */
+        0% 0%  /* bottom-left */
+    );
+    }
+    .home{
+        display: flex;
+        justify-content: flex-start;
+    }
+    .home a{
+        text-decoration: none;
+        color: white;
+        border: 2px solid black;
+        background-color: black;
+        padding: 5px;
+        border-radius: 20px;
+    }
+
+    /* basic intro */
+    .intro{
+        margin-top: 200px;
+    }
+    .name{
+        margin-top: 35px;
+        font-size: 35px;
+    }
+
+    /* links */
+    .end{
+        margin-top: 100px;
+        width: 400px;
+        
+    }
+    .link{
+        display: flex;
+        justify-content: space-around;
+    }
+    .link a{
+        text-decoration: none;
+        color: black;
+        font-size: 30px;
+    }
+
+
+
+
+    /* right side */
+    .right{
+        width: 50%;
+        height: 700px;
+        background-color: black;
+    }
+    .navbar{
+        padding: 30px 100px;
+        display: flex;
+        justify-content: space-around;
+    }
+    .navbar a{
+        padding: 5px;
+        text-decoration: none;
+        color: white;
+    }  
+    #contact{
+        border: 2px solid white;
+        background-color: white;
+        border-radius: 20px;
+        color: black;
+    }
+    #contact:hover{
+        background-color: black;
+        color: white;
+    } 
+    .img img{
+        width: 550px;
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="home">
+                <a href="">Home</a>
+            </div>    
+            <div class="intro">
+                <div>
+                    <h2>Hi, I am</h2>
+                </div>
+                <div class="name">
+                    <h1>Suryansh Kumar</h1>
+                </div>
+            </div>
+            <div class="end">
+                <div class="link">
+                    <a href="https://www.linkedin.com/in/suryansh-kumar-688627343/" title="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/SuryanshKumar001" title="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.kaggle.com/codersuryansh" title="Kaggle Profile"><i class="fa-brands fa-kaggle"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="navbar">
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="project.html">Project</a>
+                <a id="contact" href="contact.html">Connect with me</a>
+            </div>
+            <div class="img"><img src="image.png" alt=""></div>
+        </div>
+    </div>
+</body>
+</html>
